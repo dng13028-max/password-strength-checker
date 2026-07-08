@@ -1,10 +1,11 @@
 import hashlib
 import urllib.request
+import getpass
 from colorama import init, Fore, Style
 
 init(autoreset=True)
 
-password = input("Enter a password to test: ")
+password = getpass.getpass("Enter a password to test: ")
 
 sha1_hash = hashlib.sha1(password.encode("utf-8")).hexdigest().upper()
 print("SHA-1 hash:", sha1_hash)
