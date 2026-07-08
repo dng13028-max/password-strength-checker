@@ -8,6 +8,7 @@ A command-line tool written in Python that evaluates password strength and check
 - Gives an overall score (out of 5) and a rating: Weak, Medium, or Strong
 - Provides specific suggestions for improving a weak password
 - Checks the password against real-world breach data without ever sending the actual password over the internet
+- Color-codes the rating in the terminal (red for Weak, yellow for Medium, green for Strong)
 
 ## How the breach check works (k-anonymity)
 
@@ -25,7 +26,10 @@ This means the full password, and even its full hash, never leave your computer.
 - Python 3.x
 - An internet connection (for the breach-check step)
 
-No external packages are required — the script only uses Python's built-in `hashlib` and `urllib` modules.
+Install dependencies with:
+```
+pip install -r requirements.txt
+```
 
 ## Usage
 
