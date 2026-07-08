@@ -1,5 +1,8 @@
 import hashlib
 import urllib.request
+from colorama import init, Fore, Style
+
+init(autoreset=True)
 
 password = input("Enter a password to test: ")
 
@@ -65,12 +68,15 @@ print("Score:", score, "out of 5")
 
 if score <= 2:
     rating = "Weak"
+    color = Fore.RED
 elif score <= 4:
     rating = "Medium"
+    color = Fore.YELLOW
 else:
     rating = "Strong"
+    color = Fore.GREEN
 
-print("Rating:", rating)
+print("Rating:", color + rating)
 
 suggestions = []
 if len(password) < 8:
